@@ -1,4 +1,3 @@
-#
 ![banner](assets/big_banner.png)
 <div align=center">
 
@@ -6,11 +5,7 @@
 [![!hangar](https://raw.githubusercontent.com/intergrav/devins-badges/0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/available/hangar_vector.svg)](https://hangar.papermc.io/itsphox7/NewMaintenance)
 ![nospigot](https://raw.githubusercontent.com/intergrav/devins-badges/0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/unsupported/spigot_vector.svg)
 
-
-NewMaintenance is a paper plugin, that allows you to set your server in maintenance mode with advanced features. 
-
-This plugin is fully customizable, you can change everything.
-
+NewMaintenance is a paper plugin, that allows you to set your server in maintenance mode with advanced features.
 </div>
 
 ---
