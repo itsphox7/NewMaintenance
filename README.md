@@ -1,4 +1,4 @@
-![banner](https://i.imgur.com/j5JbJLP.png)
+![banner](https://i.imgur.com/qgUcEWV.png)
 
 
 [![!modrinth](https://raw.githubusercontent.com/intergrav/devins-badges/0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/available/modrinth_vector.svg)]()
